@@ -31,6 +31,7 @@ fn main() {
 
 fn celsius_to_farenheit(){
     let mut input = String::new();
+    println!("Enter the temperature to convert");
 
     io::stdin().read_line(&mut input).unwrap();
 
@@ -44,12 +45,14 @@ fn celsius_to_farenheit(){
 
     let ans : f64 = 9.0*temp/5.0 + 32.0;
 
-    println!("Your Converted Temperature is {ans}");
+    println!("Your Converted Temperature is {ans:.2}");
 
 }
 
 fn farenheit_to_celsius(){
     let mut input = String::new();
+
+    println!("Enter the temperature to convert");
 
     io::stdin().read_line(&mut input).unwrap();
 
@@ -63,6 +66,6 @@ fn farenheit_to_celsius(){
 
     let ans : f64 = (temp-32.0)*5.0/9.0;
 
-    println!("Your Converted Temperature to farenheit is {ans}");
+    println!("Your Converted Temperature to Celsius is {ans:.2}");
 
 }
